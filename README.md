@@ -64,6 +64,12 @@ The code was using transform.postition which changes the position of the object 
 - I was reviewing the notes from Week 6 to create a tile map. 
 - I am still confused how to make a sprite sheet out of the tile map, but I'll watch a youtube video tonight.
 
+### W10
+
+- FIxed the checkbox UI to actually display
+- Required items also disply now
+- I was working on making sure that the items that are kicked get marked off under the hood and also within the UI (not done with that yet though)
+
 ## Open-Source Assets
 ### W1
 - Animals: https://assetstore.unity.com/packages/3d/characters/animals/animals-free-animated-low-poly-3d-models-260727 

@@ -69,6 +69,8 @@ The code was using transform.postition which changes the position of the object 
 - FIxed the checkbox UI to actually display
 - Required items also disply now
 - I was working on making sure that the items that are kicked get marked off under the hood and also within the UI (not done with that yet though)
+<img width="1151" height="636" alt="Screenshot 2026-11-30 200448" src="https://github.com/user-attachments/assets/0516b25c-008c-4120-a2da-c554b3b3bc8e" />
+
 
 ## Open-Source Assets
 ### W1
